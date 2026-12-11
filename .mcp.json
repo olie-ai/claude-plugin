@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "olie": {
+    "olie-flow-ai": {
       "type": "http",
       "url": "https://api.olie.ai/mcp/management"
     }

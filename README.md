@@ -1,4 +1,4 @@
-# Olie plugin for Claude
+# Olie Flow AI — Olie plugin for Claude
 
 Run your [Olie](https://olie.ai) workspace from Claude. Olie is a platform where teams run their processes as funnels (pipelines) of cards: sales, support, onboarding, operations. This plugin connects Claude to your workspace and teaches it how Olie works, so you can ask in plain language and get the right result on the first try.
 
@@ -13,7 +13,7 @@ Run your [Olie](https://olie.ai) workspace from Claude. Olie is a platform where
 
 | Component | Description |
 |---|---|
-| MCP connector `olie` | Remote server `https://api.olie.ai/mcp/management` (OAuth 2.1 with PKCE and dynamic client registration). |
+| MCP connector `olie-flow-ai` | Remote server `https://api.olie.ai/mcp/management` (OAuth 2.1 with PKCE and dynamic client registration). |
 | Skill `olie-fundamentals` | Data model, identifiers, error handling and safety rules. |
 | Skill `designing-funnels` | Build and change funnels, steps, statuses, tags, checklists and restrictions. |
 | Skill `working-with-cards` | Create, search, update and move cards; forms; customers and contacts. |
@@ -26,14 +26,14 @@ Run your [Olie](https://olie.ai) workspace from Claude. Olie is a platform where
 
 ```
 /plugin marketplace add olie-ai/claude-plugin
-/plugin install olie@olie
+/plugin install olie-flow-ai@olie
 ```
 
-Then run `/mcp`, select `olie` and sign in.
+Then run `/mcp`, select `olie-flow-ai` and sign in.
 
 ### Claude (web, desktop) and Cowork
 
-Install **Olie** from the plugin directory. On first use, sign in to Olie and choose the workspace you want to connect.
+Install **Olie Flow AI** from the plugin directory. On first use, sign in to Olie and choose the workspace you want to connect.
 
 ## Requirements
 
@@ -53,7 +53,7 @@ Install **Olie** from the plugin directory. On first use, sign in to Olie and ch
 
 ## Em português
 
-O plugin da Olie conecta o Claude à sua empresa na Olie e ensina o Claude a trabalhar com funis, cards, formulários e Cadernos. Instale pelo diretório de plugins do Claude (ou pelo marketplace `olie-ai/claude-plugin` no Claude Code), faça login na Olie e escolha a empresa. Depois é só pedir: "monta um funil de vendas", "o que tenho pra hoje?", "move o card VND-12 para Proposta".
+O plugin Olie Flow AI conecta o Claude à sua empresa na Olie e ensina o Claude a trabalhar com funis, cards, formulários e Cadernos. Instale pelo diretório de plugins do Claude (ou pelo marketplace `olie-ai/claude-plugin` no Claude Code), faça login na Olie e escolha a empresa. Depois é só pedir: "monta um funil de vendas", "o que tenho pra hoje?", "move o card VND-12 para Proposta".
 
 ## License
 

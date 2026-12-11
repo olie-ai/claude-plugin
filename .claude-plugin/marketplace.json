@@ -7,9 +7,9 @@
   "description": "Official Olie plugins for Claude.",
   "plugins": [
     {
-      "name": "olie",
+      "name": "olie-flow-ai",
       "source": "./",
-      "description": "Olie connector (OAuth) plus skills to design funnels, manage cards, forms and notebooks from Claude."
+      "description": "Olie Flow AI: connector (OAuth) plus skills to design funnels, manage cards, forms and notebooks from Claude."
     }
   ]
 }

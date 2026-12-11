@@ -42,7 +42,7 @@ Read `olie-fundamentals` first for identifiers, incremental fields and safety ru
 
 ## Content (timeline)
 
-- Read: `get-project-media-tool` (main channel by default; pass `channel_id` for another channel).
+- Read: `get-project-media-tool` (main channel by default; use `channel_id` for another channel).
 - Post a short update: `save-media-tool` with `text`. Use it for events ("Call done, client asked for a new quote"). Long documentation belongs in the card notebook (`olie-notebooks`).
 
 ## Customers and contacts
