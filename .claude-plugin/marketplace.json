@@ -1,0 +1,15 @@
+{
+  "name": "olie",
+  "owner": {
+    "name": "Olie",
+    "url": "https://olie.ai"
+  },
+  "description": "Official Olie plugins for Claude.",
+  "plugins": [
+    {
+      "name": "olie",
+      "source": "./",
+      "description": "Olie connector (OAuth) plus skills to design funnels, manage cards, forms and notebooks from Claude."
+    }
+  ]
+}

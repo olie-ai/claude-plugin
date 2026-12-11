@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "olie": {
+      "type": "http",
+      "url": "https://api.olie.ai/mcp/management"
+    }
+  }
+}

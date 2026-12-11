@@ -1,0 +1,19 @@
+{
+  "name": "olie",
+  "displayName": "Olie",
+  "version": "0.1.0",
+  "description": "Run your Olie workspace from Claude: design funnels, create and move cards, fill forms, write notebook pages and get a daily briefing. Includes the Olie MCP connector (OAuth) and skills that teach Claude how Olie works.",
+  "author": {
+    "name": "Olie",
+    "url": "https://olie.ai"
+  },
+  "homepage": "https://docs.olie.ai/guides/mcp/installation",
+  "repository": "https://github.com/olie-ai/claude-plugin",
+  "license": "MIT",
+  "keywords": ["olie", "crm", "pipeline", "kanban", "funnel", "project-management", "mcp"],
+  "icon": "assets/icon.svg",
+  "documentationUrl": "https://docs.olie.ai/guides/mcp/installation",
+  "supportUrl": "https://olie.ai/contact",
+  "privacyPolicyUrl": "https://olie.ai/privacy-policy",
+  "termsOfServiceUrl": "https://olie.ai/terms-of-service"
+}
